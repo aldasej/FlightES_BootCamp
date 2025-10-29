@@ -149,6 +149,30 @@
                     "route": "FlightDetailsESObjectPage"
                   }
                 }
+              },
+              "content": {
+                "body": {
+                  "sections": {
+                    "GeoMap": {
+                      "template": "flightlistrepes.ext.fragment.GeoMap",
+                      "position": {
+                        "placement": "After",
+                        "anchor": "GeneralInfo"
+                      },
+                      "title": "Itinerary"
+                    }
+                  }
+                },
+                "header": {
+                  "actions": {
+                    "helloBTN": {
+                      "press": "flightlistrepes.ext.controller.EXt.onInfoButtonPress",
+                      "visible": true,
+                      "enabled": true,
+                      "text": "Info"
+                    }
+                  }
+                }
               }
             }
           }
